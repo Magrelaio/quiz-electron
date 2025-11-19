@@ -1,0 +1,1 @@
+Mudar a versão do node para 22 devido a erro de incompatibilidade com o electron.
